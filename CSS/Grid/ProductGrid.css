@@ -1,0 +1,134 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.main {
+  width: 1300px;
+  margin: 40px auto;
+  padding: 10px;
+}
+
+.propular-product {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 5px;
+}
+
+.card-product {
+  overflow: hidden;
+  border-radius: 10px;
+  border: 1px solid gray;
+  padding: 10px;
+}
+
+.card-img {
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.card-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.brand {
+  font-size: 15px;
+  color: gray;
+}
+
+.product-name {
+  font-family: "Nunito", sans-serif;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.price {
+  font-size: 15px;
+  color: gray;
+}
+
+.hp {
+  border: 1px solid gray;
+  border-radius: 5px;
+  padding: 4px;
+  font-size: 10px;
+  background-color: rgb(213, 225, 235);
+}
+
+.ph {
+  border: 1px solid gray;
+  border-radius: 5px;
+  padding: 4px;
+  font-size: 10px;
+  margin-left: 10px;
+  background-color: rgb(213, 225, 235);
+}
+
+.awd {
+  border: 1px solid gray;
+  border-radius: 5px;
+  padding: 4px;
+  font-size: 10px;
+  margin-left: 10px;
+  background-color: rgb(213, 225, 235);
+}
+
+.description {
+  font-family: "Nunito", sans-serif;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.mo {
+  font-size: 12px;
+  color: gray;
+}
+
+.btn-view {
+  margin: 10px;
+  border-radius: 10px;
+  border: 1px solid gray;
+  font-size: 18px;
+  padding: 5px;
+  margin-left: 50px;
+}
+
+.btn-add {
+  margin: 10px;
+  border-radius: 10px;
+  border: 1px solid rgb(15, 3, 3);
+  font-size: 18px;
+  padding: 5px;
+  margin-left: 25px;
+  background-color: rgb(3, 3, 144);
+  color: white;
+}
+
+@media screen and (min-width: 320px) {
+  .main {
+    width: 95vw;
+  }
+  .propular-product {
+    grid-template-columns: repeat(1, 1fr);
+  }
+}
+
+@media screen and (min-width: 550px) and (max-width: 992px) {
+  .main {
+    width: 95vw;
+  }
+  .propular-product {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media screen and (min-width: 993px) {
+  .main {
+    width: 1300px;
+  }
+  .propular-product {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

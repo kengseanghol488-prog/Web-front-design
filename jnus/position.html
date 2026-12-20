@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      .box {
+        width: 300px;
+        height: 300px;
+        display: inline-block;
+      }
+
+      .box1 {
+        position: relative;
+        background-color: red;
+        top: 3rem;
+        left: 6rem;
+        z-index: 1;
+      }
+
+      .box2 {
+        position: relative;
+        background-color: rgb(10, 231, 58);
+        top: 6rem;
+        left: 3rem;
+      }
+
+      .box3 {
+        position: relative;
+        background-color: rgb(43, 14, 211);
+        top: 9rem;
+        left: 0rem;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="box box1"></div>
+    <div class="box box2"></div>
+    <div class="box box3"></div>
+  </body>
+</html>
